@@ -1,0 +1,115 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+:root {
+  --foreground-rgb: 248, 250, 252;
+  --background-rgb: 15, 23, 42;
+}
+
+body {
+  color: rgb(var(--foreground-rgb));
+  background: rgb(var(--background-rgb));
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0f172a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #475569;
+}
+
+/* Markdown styles for blog */
+.markdown h1 {
+  @apply text-3xl font-bold mb-4 mt-8 text-white;
+}
+
+.markdown h2 {
+  @apply text-2xl font-bold mb-3 mt-6 text-white;
+}
+
+.markdown h3 {
+  @apply text-xl font-bold mb-2 mt-4 text-white;
+}
+
+.markdown p {
+  @apply mb-4 text-slate-300 leading-relaxed;
+}
+
+.markdown ul {
+  @apply list-disc list-inside mb-4 text-slate-300;
+}
+
+.markdown ol {
+  @apply list-decimal list-inside mb-4 text-slate-300;
+}
+
+.markdown li {
+  @apply mb-1;
+}
+
+.markdown a {
+  @apply text-primary-400 hover:text-primary-300 underline;
+}
+
+.markdown code {
+  @apply bg-dark-card px-1.5 py-0.5 rounded text-sm font-mono text-primary-300;
+}
+
+.markdown pre {
+  @apply bg-dark-card p-4 rounded-xl mb-4 overflow-x-auto;
+}
+
+.markdown pre code {
+  @apply bg-transparent p-0 text-slate-300;
+}
+
+.markdown blockquote {
+  @apply border-l-4 border-primary-500 pl-4 italic text-slate-400 mb-4;
+}
+
+.markdown img {
+  @apply rounded-xl mb-4 max-w-full;
+}
+
+.markdown hr {
+  @apply border-dark-border my-8;
+}
+
+.markdown table {
+  @apply w-full mb-4 border-collapse;
+}
+
+.markdown th {
+  @apply border border-dark-border px-4 py-2 bg-dark-card text-left font-semibold text-white;
+}
+
+.markdown td {
+  @apply border border-dark-border px-4 py-2 text-slate-300;
+}
+
+/* Selection color */
+::selection {
+  background: rgba(14, 165, 233, 0.3);
+  color: white;
+}
